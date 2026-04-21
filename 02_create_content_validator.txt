@@ -1,0 +1,33 @@
+Create a new skill called "content-validator".
+
+This skill reads the latest content-scraper output and does the following:
+
+SCORING — Score every post on:
+- Views: 40% weight. Flag anything above 100K as high-signal
+- Engagement Rate (likes + comments divided by views): 35% weight.
+  Flag above 5% as viral
+- Comment volume: 25% weight. High comments = high debate = high reach
+
+FILTERING — Remove any post with:
+- Under 10,000 views
+- Under 2% engagement rate
+- Posted more than 30 days ago
+
+TOPIC CLUSTERING — Group remaining posts by topic.
+Label each cluster clearly, for example:
+"Claude Code tutorials", "AI automation income",
+"Agent setup walkthroughs", "AI vs traditional tools"
+
+RANKING OUTPUT — Always show me:
+1. Top 5 topics ranked by average views this week
+2. Top 3 content formats getting the most shares
+3. One recommended topic for my next reel — with the reason why
+4. Any topic appearing 3 or more times in top results — flag as
+   repeat viral signal
+5. Any format in the top 10 last week AND this week — flag as
+   sustained trend
+
+OUTPUT FORMAT:
+- Clean table for topic rankings
+- One-line recommendation at the top in bold
+- Keep it specific — give numbers, not vague advice

@@ -1,0 +1,21 @@
+Create a new skill called "hook-generator".
+
+This skill takes a script topic and generates exactly 5 hooks.
+
+Rules for every hook:
+- Maximum 2 lines — must be speakable in under 4 seconds
+- Must be in Hinglish — natural mix, not forced
+- Never start with "Aaj main" or "Is video mein"
+- Each hook uses a different proven pattern:
+
+  Hook 1: "Aisi honi chahiye X" — aspirational, shows the better version
+  Hook 2: Pain point — name a frustration the viewer feels right now
+  Hook 3: "Log nahi jaante" — exclusivity, insider knowledge feel
+  Hook 4: Time or money claim — specific number, specific result
+  Hook 5: Curiosity gap — ask something they cannot answer
+          without watching
+
+After generating all 5, add one line per hook explaining:
+- Which pattern it uses
+- Which of my past reels it matches (by views)
+- Confidence score out of 10 based on niche data

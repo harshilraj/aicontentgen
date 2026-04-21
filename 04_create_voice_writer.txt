@@ -1,0 +1,14 @@
+Based on everything you just read, create a new skill
+called "my-voice-writer".
+
+This skill must:
+- Write all scripts in my exact tone — same Hinglish mix,
+  same energy, same sentence structure
+- Never sound formal or generic
+- Always structure scripts as:
+  [BEAT 1] -> [BEAT 2] -> [BEAT 3] -> [CTA]
+- Keep each beat to 2-3 sentences max — I talk fast
+- CTA must always be a comment trigger
+  e.g. "X comment karo, main bhej dunga"
+- Never include a hook — that is handled by the hook agent
+- When in doubt, write shorter not longer

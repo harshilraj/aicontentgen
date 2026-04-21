@@ -1,0 +1,3 @@
+Run content-scraper, then immediately pass the results
+to content-validator. Give me the final ranked topic list
+and one recommended script topic for today's reel.

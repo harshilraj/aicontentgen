@@ -1,0 +1,7 @@
+Write a new video script using my tone.
+
+Past scripts:
+{past_scripts}
+
+Insights:
+{validated_data}

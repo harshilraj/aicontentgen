@@ -1,0 +1,10 @@
+Run content-scraper, then content-validator, then
+my-voice-writer, then hook-generator.
+
+Topic for today: [paste today's topic here]
+
+Give me:
+1. Validated topic confirmation with average views
+2. Full script in my voice — no hook included
+3. Five hooks with confidence scores
+4. Recommended hook to use today with reason why

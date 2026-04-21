@@ -1,0 +1,14 @@
+Create a new skill called "content-scraper".
+
+This skill should:
+- Scrape Instagram Reels, YouTube Shorts, and Twitter/X posts. For scraping
+  use agent skills and it should also provide the transcript using whisper.
+- Focus only on AI tools, Claude Code, and automation niche content
+- Target these keywords: "Claude Code", "AI agents", "N8N automation",
+  "AI coding", "vibe coding", "Claude skills", "OpenClaw", "AI automation"
+- Track these competitor accounts: [paste 3-5 competitor handles here]
+- For each post collect: hook text, full caption, views, likes,
+  comments, engagement rate, post date, platform, content format
+- Pull last 7 days of content only
+- Save output as a table sorted by views, highest first
+- Flag any post with ER above 5% or views above 100K with a VIRAL tag
